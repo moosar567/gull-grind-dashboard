@@ -9,6 +9,7 @@ To start it:
 pip install -r requirements.txt
 streamlit run app.py
 ```
+If `streamlit` is not found, open a new terminal or run `python -m streamlit run app.py`.
 
 ## How to use each page
 Choose stores, dates and a measure in the sidebar. Every chart on the history pages follows those choices.
@@ -52,5 +53,5 @@ To recreate `forecast_2026.csv`, run `python make_forecast_file.py`.
 - 7 days have no temperature. Each is filled with the average of the days before and after.
 
 ## AI-use statement
-- **Claude (Anthropic)** assisted with writing of the code, including the dashboard (`app.py`), the data cleaning (`data_tools.py`) and the forecast model (`forecast_model.py`). It also produced `forecast_2026.csv`, tested the model on 2025.
+- **Claude (Anthropic)** assisted with writing of the code, including the dashboard (`app.py`), the data cleaning (`data_tools.py`) and the forecast model (`forecast_model.py`). It also produced `forecast_2026.csv`.
 
